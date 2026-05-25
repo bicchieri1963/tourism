@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Example Fishing Cooperative | Esperienza Lamparata a Monopoli",
+    "description": "Vivi la pesca notturna tradizionale della Lamparata nel porto di Monopoli. Serata autentica, cena a bordo e prenotazione via WhatsApp."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "experience": "Esperienza",
+    "menu": "Menu",
+    "book": "Prenota",
+    "contact": "Contatti"
+  },
+  "hero": {
+    "title": "Traditional Night Fishing Experience",
+    "subtitle": "Sotto un cielo stellato, tra luci che danzano sul mare e sapori autentici della costa pugliese: vivi la Lamparata come i pescatori di una volta.",
+    "ctaBook": "Prenota ora",
+    "ctaDiscover": "Scopri l'esperienza",
+    "badge": "Monopoli · Puglia"
+  },
+  "about": {
+    "label": "Chi siamo",
+    "title": "La tradizione della Lamparata",
+    "intro": "Un patrimonio vivo da condividere con chi ama il mare autentico.",
+    "paragraphs": [
+      "La Lamparata è un'antica tecnica di pesca per il pesce azzurro tramandata da generazioni lungo le coste pugliesi. Al calar del sole, i pescatori salpano dal porto con piccole imbarcazioni illuminate da potenti lampare che attirano il pesce verso la superficie dell'acqua.",
+      "Il nome deriva dalla «lampara», un fascio di luce potentissimo che crea uno spettacolo unico: il mare che si illumina di verde smeraldo, le reti che scendono al momento perfetto, la coordinazione silenziosa di uomini che conoscono il ritmo del mare.",
+      "Questa tecnica affonda le radici in epoche in cui la pesca notturna era l'unico modo per portare a tavola sardine, acciughe e altri pesci azzurri. Oggi la Lamparata non è solo un mestiere, ma un patrimonio culturale da vivere e conservare.",
+      "La Example Fishing Cooperative ti accoglie a bordo per una serata autentica: dall'incontro al porto di Monopoli alla pesca vera e propria, fino alla cena con il pesce appena pescato, preparato secondo le ricette tradizionali della costa."
+    ],
+    "timeline": [
+      { "year": "Secoli fa", "title": "Origini", "text": "La pesca con luce notturna nasce come metodo per catturare il pesce azzurro lungo l'Adriatico." },
+      { "year": "Oggi", "title": "Patrimonio", "text": "Un rito di comunità che unisce pescatori, mare e ospiti in un'esperienza condivisa." },
+      { "year": "La sera", "title": "La tua notte", "text": "Stelle, lampare, reti e sapori: vivi la Lamparata dal porto al ritorno a mezzanotte." }
+    ]
+  },
+  "experience": {
+    "label": "Esperienza",
+    "title": "La serata, passo dopo passo",
+    "subtitle": "Un viaggio notturno dal porto al mare e ritorno, con tempi chiari e un'atmosfera da ricordare.",
+    "steps": [
+      { "time": "20:00 – 20:30", "title": "Incontro", "description": "Porto di Monopoli. Accoglienza, briefing e saluto all'equipaggio.", "location": "Porto di Monopoli" },
+      { "time": "21:00", "title": "Partenza", "description": "Salpiamo verso le zone di pesca. Le lampare accendono il mare.", "location": "Mare aperto" },
+      { "time": "00:00", "title": "Ritorno", "description": "Rientro in porto dopo cena a bordo e la magia della notte.", "location": "Porto di Monopoli" }
+    ]
+  },
+  "menu": {
+    "label": "Menu",
+    "title": "Sapori del mare a bordo",
+    "subtitle": "Un menu di esempio — facilmente personalizzabile.",
+    "items": {
+      "primo": { "course": "Primo", "description": "Tonno, capperi, olive e pomodoro" },
+      "frittura": { "course": "Secondo", "description": "Frittura di pesce" },
+      "vino": { "course": "Bevanda", "description": "Vino bianco" },
+      "dolce": { "course": "Dolce", "description": "Anguria" }
+    },
+    "glutenFree": "Opzione senza glutine disponibile su richiesta",
+    "intolerance": "Segnalaci intolleranze o allergie in fase di prenotazione"
+  },
+  "booking": {
+    "label": "Prenota",
+    "title": "Prenota la tua serata",
+    "subtitle": "Compila il modulo: ti invieremo su WhatsApp un messaggio già pronto con tutti i dettagli.",
+    "date": "Data dell'esperienza",
+    "adults": "Adulti",
+    "children": "Bambini (5–12)",
+    "infants": "Bambini 0–4 (gratuiti)",
+    "name": "Nome e cognome",
+    "phone": "Telefono",
+    "notes": "Note (intolleranze, richieste)",
+    "total": "Totale stimato",
+    "perPerson": "a persona",
+    "free": "Gratuito",
+    "cta": "Prenota via WhatsApp",
+    "selectDate": "Seleziona una data"
+  },
+  "pricing": {
+    "label": "Prezzi",
+    "title": "Tariffe trasparenti",
+    "subtitle": "Nessuna sorpresa: prezzi chiari per ogni partecipante.",
+    "adult": { "title": "Adulto", "price": "€50", "description": "Esperienza completa con cena a bordo" },
+    "child": { "title": "Bambino", "price": "€40", "description": "Età 5–12 anni" },
+    "infant": { "title": "0–4 anni", "price": "Gratis", "description": "Sempre benvenuti in famiglia" },
+    "highlight": "Esperienza consigliata"
+  },
+  "contact": {
+    "label": "Contatti",
+    "title": "Siamo a un messaggio da te",
+    "subtitle": "Il modo più veloce per prenotare o chiedere informazioni.",
+    "whatsapp": "Scrivici su WhatsApp",
+    "phone": "Telefono",
+    "rulesTitle": "Regole di prenotazione",
+    "rules": [
+      "Prenotazione entro le 12:00 del giorno precedente",
+      "Conferma via WhatsApp da parte della cooperativa",
+      "Presentarsi al porto 15 minuti prima dell'orario indicato"
+    ],
+    "cancellationTitle": "Politica di cancellazione",
+    "cancellation": "Cancellazione gratuita fino a 48 ore prima. Oltre tale termine, contattaci per valutare il rimborso o il riprogrammamento."
+  },
+  "legal": {
+    "label": "Informazioni",
+    "title": "Politiche e sicurezza",
+    "weather": {
+      "title": "Condizioni meteo",
+      "text": "In caso di maltempo o mare agitato, l'uscita può essere rinviata per sicurezza. Ti contatteremo in anticipo per riprogrammare la serata."
+    },
+    "refund": {
+      "title": "Rimborsi",
+      "text": "Rimborso completo entro 10 giorni dalla data di pagamento se la cooperativa annulla l'uscita per cause organizzative o meteo."
+    },
+    "safety": {
+      "title": "Sicurezza",
+      "text": "Imbarcazioni attrezzate secondo normativa, giubbotti di salvataggio a bordo e briefing obbligatorio prima della partenza."
+    }
+  },
+  "footer": {
+    "rights": "Tutti i diritti riservati",
+    "tagline": "Esperienza turistica · Lamparata · Monopoli"
+  }
+}

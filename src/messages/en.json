@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Example Fishing Cooperative | Traditional Night Fishing in Monopoli",
+    "description": "Experience authentic Lamparata night fishing in Monopoli harbour. Premium evening at sea with onboard dinner and WhatsApp booking."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "menu": "Menu",
+    "book": "Book",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Traditional Night Fishing Experience",
+    "subtitle": "Under a star-filled sky, with lights dancing on the water and the true flavours of the Apulian coast — live the Lamparata as local fishermen have for generations.",
+    "ctaBook": "Book Now",
+    "ctaDiscover": "Discover Experience",
+    "badge": "Monopoli · Apulia"
+  },
+  "about": {
+    "label": "About us",
+    "title": "The Lamparata tradition",
+    "intro": "A living heritage to share with those who love the authentic sea.",
+    "paragraphs": [
+      "Lamparata is an ancient technique for catching blue fish, passed down through generations along the Apulian coast. At sunset, fishermen leave the harbour in small boats lit by powerful lamps that draw fish to the surface.",
+      "The name comes from the «lampara», an intense beam of light that creates a unique spectacle: emerald-green water, nets lowered at the perfect moment, and the silent coordination of men who know the rhythm of the sea.",
+      "This technique has roots in times when night fishing was the only way to bring sardines, anchovies and other blue fish to the table. Today, Lamparata is not only a trade but a cultural treasure to experience and preserve.",
+      "Example Fishing Cooperative welcomes you on board for an authentic evening: from the meeting at Monopoli harbour to the actual fishing, ending with dinner featuring freshly caught fish prepared according to traditional coastal recipes."
+    ],
+    "timeline": [
+      { "year": "Centuries ago", "title": "Origins", "text": "Night fishing with light was born as a method to catch blue fish along the Adriatic." },
+      { "year": "Today", "title": "Heritage", "text": "A community ritual that brings together fishermen, the sea and guests in a shared experience." },
+      { "year": "Your night", "title": "Your evening", "text": "Stars, lamps, nets and flavours — experience Lamparata from harbour to midnight return." }
+    ]
+  },
+  "experience": {
+    "label": "Experience",
+    "title": "The evening, step by step",
+    "subtitle": "A night journey from harbour to open sea and back, with clear timings and an unforgettable atmosphere.",
+    "steps": [
+      { "time": "20:00 – 20:30", "title": "Meeting", "description": "Monopoli harbour. Welcome, briefing and meet the crew.", "location": "Monopoli harbour" },
+      { "time": "21:00", "title": "Departure", "description": "We set sail to the fishing grounds. The lamps light up the sea.", "location": "Open sea" },
+      { "time": "00:00", "title": "Return", "description": "Back to harbour after onboard dinner and the magic of the night.", "location": "Monopoli harbour" }
+    ]
+  },
+  "menu": {
+    "label": "Menu",
+    "title": "Flavours of the sea on board",
+    "subtitle": "Sample menu — easily customisable.",
+    "items": {
+      "primo": { "course": "First course", "description": "Tuna, capers, olives and tomato" },
+      "frittura": { "course": "Main", "description": "Fried fish" },
+      "vino": { "course": "Drink", "description": "White wine" },
+      "dolce": { "course": "Dessert", "description": "Watermelon" }
+    },
+    "glutenFree": "Gluten-free option available on request",
+    "intolerance": "Please tell us about intolerances or allergies when booking"
+  },
+  "booking": {
+    "label": "Book",
+    "title": "Book your evening",
+    "subtitle": "Fill in the form — we'll open WhatsApp with a pre-filled message including all details.",
+    "date": "Experience date",
+    "adults": "Adults",
+    "children": "Children (5–12)",
+    "infants": "Children 0–4 (free)",
+    "name": "Full name",
+    "phone": "Phone",
+    "notes": "Notes (intolerances, requests)",
+    "total": "Estimated total",
+    "perPerson": "per person",
+    "free": "Free",
+    "cta": "Book via WhatsApp",
+    "selectDate": "Select a date"
+  },
+  "pricing": {
+    "label": "Pricing",
+    "title": "Transparent rates",
+    "subtitle": "No surprises — clear prices for every guest.",
+    "adult": { "title": "Adult", "price": "€50", "description": "Full experience with onboard dinner" },
+    "child": { "title": "Child", "price": "€40", "description": "Ages 5–12" },
+    "infant": { "title": "0–4 years", "price": "Free", "description": "Always welcome in the family" },
+    "highlight": "Recommended experience"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "We're one message away",
+    "subtitle": "The fastest way to book or ask for information.",
+    "whatsapp": "Message us on WhatsApp",
+    "phone": "Phone",
+    "rulesTitle": "Booking rules",
+    "rules": [
+      "Reservation before 12:00 noon the previous day",
+      "Confirmation via WhatsApp from the cooperative",
+      "Arrive at the harbour 15 minutes before the scheduled time"
+    ],
+    "cancellationTitle": "Cancellation policy",
+    "cancellation": "Free cancellation up to 48 hours before. After that, contact us to discuss refund or rescheduling."
+  },
+  "legal": {
+    "label": "Information",
+    "title": "Policies & safety",
+    "weather": {
+      "title": "Weather conditions",
+      "text": "In case of bad weather or rough seas, the trip may be postponed for safety. We will contact you in advance to reschedule."
+    },
+    "refund": {
+      "title": "Refunds",
+      "text": "Full refund within 10 days of payment if the cooperative cancels the trip for organisational or weather reasons."
+    },
+    "safety": {
+      "title": "Safety",
+      "text": "Boats equipped according to regulations, life jackets on board and mandatory safety briefing before departure."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "tagline": "Tourism experience · Lamparata · Monopoli"
+  }
+}
